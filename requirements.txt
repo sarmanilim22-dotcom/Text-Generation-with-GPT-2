@@ -1,4 +1,4 @@
 torch
-traansformers
+transformers
 datasets
 accelerate
